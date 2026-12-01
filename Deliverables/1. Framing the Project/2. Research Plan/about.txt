@@ -1,0 +1,3 @@
+A research plan describing which analyses should be conducted later (market study, user research,
+competitive analysis), including their objectives, methods, and expected outputs, without executing
+them yet.

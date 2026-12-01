@@ -1,0 +1,3 @@
+No project is free from uncertainty. You're asked to step back and identify the main risks that could threaten the success of the project.
+
+You are expected to submit a risk register identifying at least five major risks, with an assessment of their probability and impact, and a proposed mitigation strategy for each.

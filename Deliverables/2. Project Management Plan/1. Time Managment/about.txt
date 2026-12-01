@@ -1,0 +1,9 @@
+You have to plan how the project would unfold, from framing to delivery through implementation. 
+
+You must submit a Gantt chart to structure phases and tasks, show dependencies, and make assumptions
+about sequencing, duration, and staffing. 
+
+It must reflect decision points, parallel activities, and logical links. 
+
+A first version should show your initial reasoning and assumptions, and it should be revised as the
+project progresses and new insights emerge.

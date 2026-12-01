@@ -1,0 +1,2 @@
+A project framing document that synthesizes the problem space, the initial assumptions, the scope
+of the project, and what is explicitly out of scope. This acts as a shared reference for all stakeholders.

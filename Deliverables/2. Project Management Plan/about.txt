@@ -1,0 +1,7 @@
+Structure the path to the product delivery, using a Project Management Plan that
+describes how the project would be organized, governed, and controlled if it were to move forward.
+
+A single document would make your PMP hard to maintain and use. 
+
+You must produce a lightweight master document that explains the overall project management approach and references a set of specialized
+supporting documents. Together, these documents form a coherent and consistent whole.

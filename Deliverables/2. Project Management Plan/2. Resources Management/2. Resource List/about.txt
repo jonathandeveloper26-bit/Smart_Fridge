@@ -1,0 +1,1 @@
+You are expected to submit a resource list, structured as a table, identifying the required material resources and, where relevant, quantities and availability assumptions.
